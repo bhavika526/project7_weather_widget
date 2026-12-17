@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Smart Weather Dashboard provides real-time weather information for cities around the world.">
+
+    <title>Smart Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🌤️ Smart Weather Dashboard</h1>
+            <p>Get Real-Time Weather Information</p>
+        </header>
+
+        <!-- City Search -->
+        <section class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                aria-label="City name"
+                autocomplete="off"
+            >
+
+            <button
+                id="searchBtn"
+                aria-label="Search weather"
+                type="button"
+            >
+                Search Weather
+            </button>
+
+        </section>
+
+        <!-- Status Messages -->
+        <p
+            id="message"
+            role="status"
+            aria-live="polite"
+        ></p>
+
+        <!-- Weather Information -->
+        <section class="weather-card" id="weatherCard">
+
+            <h2 id="cityName">Search Your City</h2>
+
+            <div
+                class="weather-icon"
+                id="weatherIcon"
+                role="img"
+                aria-label="Weather condition"
+            >
+                🌤️
+            </div>
+
+            <h1 id="temperature">-- °C</h1>
+
+            <h3 id="description">Weather Condition</h3>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div class="detail">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">-- %</p>
+                </div>
+
+                <div class="detail">
+                    <h3>💨 Wind Speed</h3>
+                    <p id="windSpeed">-- km/h</p>
+                </div>
+
+                <div class="detail">
+                    <h3>🌡️ Feels Like</h3>
+                    <p id="feelsLike">-- °C</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Developed using HTML, CSS and JavaScript</p>
+            <p>Weather Data powered by Open-Meteo API</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
