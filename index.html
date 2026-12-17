@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Smart Weather Dashboard provides current weather information for cities around the world.">
+
+    <title>Smart Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header Section -->
+        <header class="header">
+            <h1>🌤️ Smart Weather Dashboard</h1>
+
+            <p>
+                Get Real-Time Weather Information
+            </p>
+        </header>
+
+
+        <!-- Search Section -->
+        <section class="search-section" aria-label="City weather search">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                    aria-label="City name"
+                    autocomplete="off"
+                    maxlength="100"
+                >
+
+                <button
+                    type="button"
+                    id="searchBtn"
+                    aria-label="Search weather"
+                >
+                    Search Weather
+                </button>
+
+            </div>
+
+            <p
+                id="message"
+                class="message"
+                role="status"
+                aria-live="polite"
+            ></p>
+
+        </section>
+
+
+        <!-- Weather Information Section -->
+        <section
+            class="weather-card"
+            id="weatherCard"
+            aria-label="Current weather information"
+        >
+
+            <!-- City Name -->
+            <h2 id="cityName">Nagpur, India</h2>
+
+
+            <!-- Weather Icon -->
+            <div
+                class="weather-icon"
+                id="weatherIcon"
+                role="img"
+                aria-label="Weather condition"
+            >
+                🌤️
+            </div>
+
+
+            <!-- Temperature -->
+            <h3 id="temperature">-- °C</h3>
+
+
+            <!-- Weather Description -->
+            <p id="description">Weather condition</p>
+
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <!-- Humidity -->
+                <article class="detail">
+                    <h4>💧 Humidity</h4>
+                    <p id="humidity">--%</p>
+                </article>
+
+
+                <!-- Wind Speed -->
+                <article class="detail">
+                    <h4>💨 Wind Speed</h4>
+                    <p id="windSpeed">-- km/h</p>
+                </article>
+
+
+                <!-- Feels Like -->
+                <article class="detail">
+                    <h4>🌡️ Feels Like</h4>
+                    <p id="feelsLike">-- °C</p>
+                </article>
+
+            </div>
+
+            <p id="lastUpdated" class="last-updated">
+                Weather information
+            </p>
+
+        </section>
+
+
+        <!-- Footer Section -->
+        <footer class="footer">
+
+            <p>
+                Developed using HTML, CSS and JavaScript
+            </p>
+
+            <p>
+                Weather Data powered by Open-Meteo API
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
